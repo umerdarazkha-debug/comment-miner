@@ -1,0 +1,12 @@
+{"kind": "youtube#commentThreadListResponse", "items": [
+ {"kind": "youtube#commentThread", "id": "t1",
+  "snippet": {"videoId": "vid_demo1", "totalReplyCount": 1,
+    "topLevelComment": {"id": "c1", "snippet": {"textOriginal": "Which mic do you use?", "authorDisplayName": "ytuser1", "publishedAt": "2026-11-20T10:00:00Z", "likeCount": 5}}},
+  "replies": {"comments": [{"id": "c1.r1", "snippet": {"textOriginal": "Same question, which microphone is it?", "authorDisplayName": "ytuser2", "publishedAt": "2026-11-21T09:00:00Z", "likeCount": 0, "parentId": "c1"}}]}},
+ {"kind": "youtube#commentThread", "id": "t2",
+  "snippet": {"videoId": "vid_demo1", "topLevelComment": {"id": "c2", "snippet": {"textDisplay": "Subscribe to my channel <a href=\"http://example.com\">here</a>", "authorDisplayName": "ytspam", "publishedAt": "2026-11-22T10:00:00Z", "likeCount": 0}}}},
+ {"kind": "youtube#commentThread", "id": "t3",
+  "snippet": {"videoId": "vid_demo1", "topLevelComment": {"id": "c3", "snippet": {"textDisplay": "👍👍", "authorDisplayName": "ytuser3", "publishedAt": "2026-11-22T11:00:00Z", "likeCount": 0}}}},
+ {"kind": "youtube#commentThread", "id": "t4",
+  "snippet": {"videoId": "vid_demo1", "topLevelComment": {"id": "c4", "snippet": {"textDisplay": "How do you make the captions?<br>Thanks", "authorDisplayName": "ytuser4", "publishedAt": "2026-11-23T11:00:00Z", "likeCount": 2}}}}
+]}
