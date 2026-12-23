@@ -42,6 +42,10 @@ Questions, requests and objections are picked out by simple patterns, then group
 
 `bash tests/run.sh` (offline, made-up comments). Asserts cluster sizes and order, that the spam, emoji-only and duplicate comments are excluded and never appear in a cluster, and that all three input shapes give the expected counts.
 
+## Who made this
+
+Built by [Umer Daraz Khan](https://umerdarazkha-debug.github.io/), an SEO and AI search consultant. More free tools are on [my site](https://umerdarazkha-debug.github.io/#tools).
+
 ## License
 
 MIT
